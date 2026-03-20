@@ -1,0 +1,906 @@
+// @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;500;600&display=swap');
+
+// .stHeroWrapper {
+//     width: 100%;
+//     background-color: #FFF1D2;
+//     padding: 80px 0;
+//     min-height: 85vh;
+//     display: flex;
+//     align-items: center;
+//     font-family: 'Poppins', sans-serif;
+// }
+
+// .stContainer {
+//     max-width: 1280px;
+//     margin: 0 auto;
+//     display: grid;
+//     grid-template-columns: 1.1fr 0.9fr;
+//     align-items: center;
+//     gap: 50px;
+//     padding: 0 5%;
+// }
+
+// .stContentCol {
+//     .stHeroTitle {
+//         font-family: 'Playfair Display', serif;
+//         font-size: clamp(40px, 6vw, 64px);
+//         line-height: 1.1;
+//         color: #78350F; 
+//         margin: 0 0 25px;
+//         font-weight: 700;
+
+//        .stGoldHighlight {
+//     display: inline-block;
+//     font-weight: 800;
+//     background: linear-gradient(
+//       90deg, 
+//       #d68900 0%, 
+//       #eeb012 25%, 
+//       #fff5d7 50%, 
+//       #eeb012 75%, 
+//       #d68900 100%
+//     );
+    
+//     background-size: 200% auto; 
+    
+//     -webkit-background-clip: text;
+//     -webkit-text-fill-color: transparent;
+//     filter: drop-shadow(0 2px 4px rgba(214, 137, 0, 0.2));
+//   }
+//     }
+
+//     .stHeroDesc {
+//         font-size: 16px;
+//         color: #63320c;
+//         line-height: 1.6;
+//         max-width: 520px;
+//         margin: 0 0 45px;
+//         opacity: 0.9;
+//     }
+// }
+
+// .stRateCardsGroup {
+//     display: flex;
+//     gap: 25px;
+//     margin-bottom: 20px;
+
+//     .stRateCard {
+//         background-color: #fff;
+//         border: 2px solid #F59E0B; 
+//         padding: 25px 35px;
+//         border-radius: 20px;
+//         text-align: center;
+//         min-width: 200px;
+//         box-shadow: 10 10px 25px#F59E0B;
+//         transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+//         &:hover {
+//             transform: translateY(-5px);
+//             box-shadow: 0 15px 35px#F59E0B;
+//         }
+
+//         .stKaratLabel {
+//             font-size: 13px;
+//             color: #aaa;
+//             letter-spacing: 1px;
+//             font-weight: 600;
+//             display: block;
+//             margin-bottom: 8px;
+//         }
+
+//         .stRateValue {
+//             font-size: 42px;
+//             color: #3d1f08;
+//             font-weight: 700;
+//             margin: 0;
+//             line-height: 1.1;
+
+//             .stCurrency {
+//                 font-size: 28px;
+//                 vertical-align: top;
+//                 margin-right: 2px;
+//             }
+//         }
+
+//         .stUnit {
+//             font-size: 14px;
+//             color: #888;
+//             display: block;
+//             margin-top: 5px;
+//         }
+//     }
+
+//     .stActiveCard {
+//         border-color: #f39c12; 
+//         background-color: #fffdf9;
+//     }
+// }
+
+// .stLastUpdate {
+//     font-size: 13px;
+//     color: #d68900;
+//     display: flex;
+//     align-items: center;
+//     gap: 7px;
+//     margin-bottom: 45px;
+//     font-weight: 500;
+// }
+
+// .stBtnGroup {
+//     display: flex;
+//     gap: 20px;
+
+//     .stPrimaryBtn {
+//         background: linear-gradient(90deg, #eeb012, #f39c12);
+//         color: #3d1f08;
+//         border: none;
+//         padding: 18px 30px;
+//         border-radius: 12px;
+//         font-weight: 700;
+//         font-size: 16px;
+//         cursor: pointer;
+//         box-shadow: 0 4px 15px rgba(238, 176, 18, 0.4);
+//         transition: all 0.3s ease;
+
+//         &:hover {
+//             transform: translateY(-2px);
+//             box-shadow: 0 6px 20px rgba(238, 176, 18, 0.5);
+//         }
+//     }
+
+//     .stSecondaryBtn {
+//         background: transparent;
+//         color: #63320c;
+//         border: 2px solid #f1e1c3;
+//         padding: 18px 30px;
+//         border-radius: 12px;
+//         font-weight: 700;
+//         font-size: 16px;
+//         cursor: pointer;
+//         transition: all 0.3s ease;
+
+//         &:hover {
+//             background: rgba(241, 225, 195, 0.2);
+//             border-color: #e2cba0;
+//         }
+//     }
+// }
+// .stGraphicCol {
+//   position: relative;
+//   display: flex;
+//   justify-content: center;
+//   align-items: center;
+
+//   .stCircularFrame {
+//     width: 400px;
+//     height: 400px;
+//     position: relative;
+//     border-radius: 50%;
+//     border: 8px solid #f39c12;
+//     padding: 10px;
+//     display: flex;
+//     justify-content: center;
+//     align-items: center;
+//     box-shadow: 0 0 50px rgba(238, 176, 18, 0.2);
+//     .stHeroImg {
+//       width: 100%;
+//       height: 100%;
+//       object-fit: cover;
+//       border-radius: 50%;
+//     }
+
+//     .stKaratDot {
+//       position: absolute;
+//       width: 18px;
+//       height: 18px;
+//       background: radial-gradient(circle, #f39c12, #a0522d);
+//       border-radius: 50%;
+//       box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+//       z-index: 5;
+//     }
+
+//     .stDotTop    { top: -10px; left: 50%; transform: translateX(-50%); }
+//     .stDotRight  { right: 20px; top: 25%; }
+//     .stDotBottom { bottom: -10px; left: 50%; transform: translateX(-50%); }
+//     .stDotLeft   { left: 20px; bottom: 25%; }
+    
+//     .stFloatingLabel {
+//       position: absolute;
+//       bottom: 20%;
+//       left: -10px;
+//       background: #f39c12;
+//       color: white;
+//       padding: 5px 12px;
+//       border-radius: 20px;
+//       font-weight: bold;
+//       box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+//     }
+//   }
+// }
+
+// @media (max-width: 768px) {
+//   .stCircularFrame {
+//     width: 280px !important;
+//     height: 280px !important;
+//   }
+// }
+
+// /* Media Queries */
+// @media (max-width: 1024px) {
+//     .stContainer {
+//         grid-template-columns: 1fr;
+//         text-align: center;
+//         gap: 60px;
+//     }
+
+//     .stHeroDesc {
+//         margin: 0 auto 45px;
+//     }
+
+//     .stRateCardsGroup,
+//     .stBtnGroup,
+//     .stLastUpdate {
+//         justify-content: center;
+//     }
+
+//     .stFloatingLabel {
+//         left: 10px !important; // Adjust mobile position
+//     }
+// }
+
+// @media (max-width: 640px) {
+//     .stHeroWrapper {
+//         padding: 60px 0;
+//     }
+
+//     .stRateCardsGroup {
+//         flex-direction: column;
+//         align-items: center;
+//         gap: 15px;
+
+//         .stRateCard {
+//             width: 100%;
+//             max-width: 280px;
+//         }
+//     }
+
+//     .stBtnGroup {
+//         flex-direction: column;
+//         gap: 15px;
+
+//         .stPrimaryBtn,
+//         .stSecondaryBtn {
+//             width: 100%;
+//         }
+//     }
+
+//     .stCircularFrame {
+//         width: 300px;
+//         height: 300px;
+//     }
+// }
+// /* --- Keyframe Animations --- */
+
+// // Gold text shine animation
+// @keyframes shineGold {
+//   0% { background-position: 0% 50%; }
+//   100% { background-position: 200% 50%; }
+// }
+
+// // Hero Graphic rotation
+// @keyframes rotateGraphic {
+//   from { transform: rotate(0deg); }
+//   to { transform: rotate(360deg); }
+// }
+
+// // Subtle float for cards
+// @keyframes float {
+//   0% { transform: translateY(0px); }
+//   50% { transform: translateY(-10px); }
+//   100% { transform: translateY(0px); }
+// }
+
+// .stHeroWrapper {
+//   // ... existing styles ...
+//   overflow: hidden; // Animation veliya pogaama iruka
+// }
+
+// .stContentCol {
+//   .stHeroTitle {
+//     // ... existing styles ...
+
+//     .stGoldHighlight {
+//       // Existing gradient properties
+//       background: linear-gradient(
+//         90deg, 
+//         #d68900 0%, 
+//         #eeb012 25%, 
+//         #fff5d7 50%, 
+//         #eeb012 75%, 
+//         #d68900 100%
+//       );
+//       background-size: 200% auto;
+//       -webkit-background-clip: text;
+//       -webkit-text-fill-color: transparent;
+      
+//       // Cinematic Shine Animation Trigger
+//       animation: shineGold 3s linear infinite;
+//     }
+//   }
+// }
+
+// .stRateCard {
+//   // Existing styles
+//   animation: float 4s ease-in-out infinite;
+  
+//   // Oru card-kum innoru card-kum gap iruka delay
+//   &:nth-child(2) {
+//     animation-delay: 1s;
+//   }
+// }
+
+// .stGraphicCol {
+//   .stCircularFrame {
+//     // Rotation logic
+//     animation: rotateGraphic 20s linear infinite;
+    
+//     // Graphic rotate aagum pothu content ulla straight-ah iruka
+//     .stInnerCircle {
+//        // Optional: reverse rotate if you want content inside to stay still
+//     }
+//   }
+// }
+
+// /* --- Responsive Media Queries --- */
+
+// @media (max-width: 1024px) {
+//   .stContainer {
+//     grid-template-columns: 1fr;
+//     text-align: center;
+//     padding: 40px 20px;
+//   }
+
+//   .stContentCol {
+//     order: 2; // Content mobile-la keela varum
+//     .stHeroTitle { font-size: 48px; }
+//     .stHeroDesc { margin: 0 auto 30px; }
+//   }
+
+//   .stGraphicCol {
+//     order: 1; // Image mobile-la mela varum
+//     margin-bottom: 40px;
+    
+//     .stCircularFrame {
+//       width: 320px;
+//       height: 320px;
+//     }
+//   }
+// }
+
+// @media (max-width: 480px) {
+//   .stHeroTitle {
+//     font-size: 32px !important;
+//   }
+  
+//   .stRateCardsGroup {
+//     .stRateCard {
+//       min-width: 100%; 
+//       padding: 15px;
+      
+//       .stRateValue { font-size: 32px; }
+//     }
+//   }
+
+//   .stBtnGroup {
+//     flex-direction: column;
+//     width: 100%;
+    
+//     button {
+//       width: 100%;
+//     }
+//   }
+// }
+// @keyframes shineGold {
+//   0% { background-position: 0% 50%; }
+//   100% { background-position: 200% 50%; }
+// }
+
+// @keyframes rotateGraphic {
+//   from { transform: rotate(0deg); }
+//   to { transform: rotate(360deg); }
+// }
+
+// @keyframes float {
+//   0%, 100% { transform: translateY(0px); }
+//   50% { transform: translateY(-10px); }
+// }
+
+// .stHeroWrapper {
+//   width: 100%;
+//   background-color: #FFF1D2;
+//   padding: 80px 0;
+//   min-height: 85vh;
+//   display: flex;
+//   align-items: center;
+//   overflow: hidden; 
+//   font-family: 'Poppins', sans-serif;
+// }
+// /* --- Media Query Logic --- */
+
+// // 1. Tablet & IPads (1024px and below)
+// @media (max-width: 1024px) {
+//   .stHeroWrapper {
+//     padding: 60px 0;
+//     height: auto;
+//     min-height: 100vh;
+//   }
+
+//   .stContainer {
+//     grid-template-columns: 1fr; // Single column
+//     text-align: center;
+//     gap: 30px;
+//     padding: 0 20px;
+//   }
+
+//   .stGraphicCol {
+//     order: 1; // மொபைலில் படம் மேலே வரும்
+//     margin-bottom: 20px;
+
+//     .stCircularFrame {
+//       width: 320px;
+//       height: 320px;
+//     }
+//   }
+
+//   .stContentCol {
+//     order: 2; // மொபைலில் டெக்ஸ்ட் கீழே வரும்
+//     display: flex;
+//     flex-direction: column;
+//     align-items: center;
+
+//     .stHeroTitle {
+//       font-size: 42px;
+//       br { display: none; } // மொபைலில் தேவையற்ற லைன் பிரேக்கை தவிர்க்க
+//     }
+
+//     .stHeroDesc {
+//       margin: 0 auto 30px;
+//     }
+//   }
+
+//   .stRateCardsGroup {
+//     justify-content: center;
+//     width: 100%;
+//   }
+
+//   .stBtnGroup {
+//     justify-content: center;
+//     width: 100%;
+//   }
+// }
+
+// // 2. Mobile Phones (640px and below)
+// @media (max-width: 640px) {
+//   .stHeroTitle {
+//     font-size: 34px !important;
+//   }
+
+//   .stRateCardsGroup {
+//     flex-direction: column; // கார்டுகள் ஒன்றன் கீழ் ஒன்றாக வரும்
+//     align-items: center;
+//     gap: 15px;
+
+//     .stRateCard {
+//       width: 100%;
+//       max-width: 300px;
+//       min-width: unset;
+//       padding: 20px;
+
+//       .stRateValue {
+//         font-size: 34px;
+//       }
+//     }
+//   }
+
+//   .stBtnGroup {
+//     flex-direction: column; // பட்டன்கள் ஒன்றன் கீழ் ஒன்றாக வரும்
+//     width: 100%;
+//     max-width: 300px;
+    
+//     button {
+//       width: 100%;
+//       padding: 15px;
+//       font-size: 14px;
+//     }
+//   }
+
+//   .stGraphicCol {
+//     .stCircularFrame {
+//       width: 250px;
+//       height: 250px;
+//     }
+    
+//     .stFloatingLabel {
+//       left: 10px !important; // கோல்டன் பேட்ஜ் பொசிஷன் அட்ஜஸ்ட்மென்ட்
+//     }
+//   }
+// }
+
+// // 3. Very Small Screens (375px and below)
+// @media (max-width: 375px) {
+//   .stHeroTitle {
+//     font-size: 28px !important;
+//   }
+  
+//   .stCircularFrame {
+//     width: 200px !important;
+//     height: 200px !important;
+//   }
+// }
+// /* --- Responsive Media Queries (Fixed Width) --- */
+
+// @media (max-width: 1024px) {
+//   .stContainer {
+//     grid-template-columns: 1fr;
+//     text-align: center;
+//     padding: 40px 24px; // ஓரங்களில் போதிய இடைவெளி
+//     gap: 20px;
+//   }
+
+//   .stGraphicCol {
+//     order: 1;
+//     .stCircularFrame {
+//       width: 300px;
+//       height: 300px;
+//       margin: 0 auto;
+//     }
+//   }
+
+//   .stContentCol {
+//     order: 2;
+//     width: 100%;
+    
+//     .stHeroTitle {
+//       font-size: 38px;
+//     }
+    
+//     .stHeroDesc {
+//       width: 100%;
+//       max-width: 450px;
+//       margin: 0 auto 30px;
+//     }
+//   }
+// }
+
+// @media (max-width: 640px) {
+//   .stHeroWrapper {
+//     padding: 40px 0;
+//   }
+
+//   .stRateCardsGroup {
+//     flex-direction: column;
+//     align-items: center;
+//     gap: 12px;
+//     width: 100%; // கன்டெய்னர் அகலம்
+
+//     .stRateCard {
+//       width: 85%; // கார்டின் அகலத்தை இன்னும் குறைத்துள்ளேன்
+//       max-width: 280px;
+//       padding: 15px 20px;
+      
+//       .stRateValue {
+//         font-size: 30px;
+//       }
+//     }
+//   }
+
+//   .stBtnGroup {
+//     flex-direction: column;
+//     width: 85%; // பட்டன் குரூப் அகலம் குறைப்பு
+//     margin: 0 auto;
+//     gap: 12px;
+
+//     button {
+//       width: 100%;
+//       padding: 14px;
+//       font-size: 14px;
+//     }
+//   }
+// }
+
+// // 320px - 425px (உங்களுடைய ஸ்கிரீன்ஷாட்டில் உள்ள அளவுக்கான ஸ்பெஷல் பிக்ஸ்)
+// @media (max-width: 425px) {
+//   .stContainer {
+//     padding: 0 15px; // ஓரம் இடிக்காமல் இருக்க
+//   }
+
+//   .stHeroTitle {
+//     font-size: 32px !important;
+//     margin-bottom: 15px;
+//   }
+
+//   .stRateCardsGroup {
+//     .stRateCard {
+//       width: 90%; // கார்டு ஸ்கிரீனை விட்டு வெளியே போகாமல் இருக்க
+//       padding: 12px;
+//     }
+//   }
+
+//   .stGraphicCol {
+//     .stCircularFrame {
+//       width: 240px; // இமேஜ் அளவை குறைத்துள்ளேன்
+//       height: 240px;
+//     }
+//   }
+// }
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;500;600&display=swap');
+
+@keyframes shineGold {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 200% 50%; }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+.stHeroWrapper {
+  width: 100%;
+  background-color: #FFF1D2;
+  padding: 80px 0;
+  min-height: 85vh;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  font-family: 'Poppins', sans-serif;
+  // background-color: yellowgreen !important;
+}
+
+.stContainer {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 50px;
+  // padding: 0 5%;
+  // background-color: blue !important;
+}
+
+.stContentCol {
+  .stHeroTitle {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(40px, 6vw, 64px);
+    line-height: 1.1;
+    color: #78350F;
+    margin: 0 0 25px;
+    font-weight: 700;
+
+    .stGoldHighlight {
+      display: inline-block;
+      font-weight: 800;
+      background: linear-gradient(
+        90deg, 
+        #d68900 0%, 
+        #eeb012 25%, 
+        #fff5d7 50%, 
+        #eeb012 75%, 
+        #d68900 100%
+      );
+      background-size: 200% auto;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      filter: drop-shadow(0 2px 4px rgba(214, 137, 0, 0.2));
+      animation: shineGold 3s linear infinite;
+    }
+  }
+
+  .stHeroDesc {
+    font-size: 16px;
+    color: #63320c;
+    line-height: 1.6;
+    max-width: 520px;
+    margin: 0 0 45px;
+    opacity: 0.9;
+  }
+}
+
+.stRateCardsGroup {
+  display: flex;
+  gap: 25px;
+  margin-bottom: 20px;
+
+  .stRateCard {
+    background-color: #fff;
+    border: 2px solid #F59E0B;
+    padding: 25px 35px;
+    border-radius: 20px;
+    text-align: center;
+    min-width: 200px;
+    box-shadow: 0 10px 25px rgba(245, 158, 11, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    animation: float 4s ease-in-out infinite;
+
+    &:nth-child(2) {
+      animation-delay: 1s;
+    }
+
+    &:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 15px 35px rgba(245, 158, 11, 0.4);
+    }
+
+    .stKaratLabel {
+      font-size: 13px;
+      color: #aaa;
+      letter-spacing: 1px;
+      font-weight: 600;
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    .stRateValue {
+      font-size: 42px;
+      color: #3d1f08;
+      font-weight: 700;
+      margin: 0;
+      line-height: 1.1;
+
+      .stCurrency {
+        font-size: 28px;
+        vertical-align: top;
+        margin-right: 2px;
+      }
+    }
+
+    .stUnit {
+      font-size: 14px;
+      color: #888;
+      display: block;
+      margin-top: 5px;
+    }
+  }
+
+  .stActiveCard {
+    background-color: #fffdf9;
+    border-color: #f39c12;
+  }
+}
+
+.stLastUpdate {
+  font-size: 13px;
+  color: #d68900;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 45px;
+  font-weight: 500;
+}
+
+.stBtnGroup {
+  display: flex;
+  gap: 20px;
+
+  .stPrimaryBtn, .stSecondaryBtn {
+    padding: 18px 30px;
+    border-radius: 12px;
+    font-weight: 700;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+
+  .stPrimaryBtn {
+    background: linear-gradient(90deg, #eeb012, #f39c12);
+    color: #3d1f08;
+    border: none;
+    box-shadow: 0 4px 15px rgba(238, 176, 18, 0.4);
+
+    &:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(238, 176, 18, 0.5);
+    }
+  }
+
+  .stSecondaryBtn {
+    background: transparent;
+    color: #63320c;
+    border: 2px solid #f1e1c3;
+
+    &:hover {
+      background: rgba(241, 225, 195, 0.2);
+      border-color: #e2cba0;
+    }
+  }
+}
+
+.stGraphicCol {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  .stCircularFrame {
+    width: 400px;
+    height: 400px;
+    position: relative;
+    border-radius: 50%;
+    border: 8px solid #f39c12;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 0 50px rgba(238, 176, 18, 0.2);
+    /* சுழற்சி அனிமேஷன் (rotateGraphic) இங்கே நீக்கப்பட்டுள்ளது */
+
+    .stHeroImg {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 50%;
+    }
+
+    .stKaratDot {
+      position: absolute;
+      width: 18px;
+      height: 18px;
+      background: radial-gradient(circle, #f39c12, #a0522d);
+      border-radius: 50%;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+      z-index: 5;
+    }
+
+    .stDotTop    { top: -10px; left: 50%; transform: translateX(-50%); }
+    .stDotRight  { right: 20px; top: 25%; }
+    .stDotBottom { bottom: -10px; left: 50%; transform: translateX(-50%); }
+    .stDotLeft   { left: 20px; bottom: 25%; }
+    
+    .stFloatingLabel {
+      position: absolute;
+      bottom: 20%;
+      left: -10px;
+      background: #f39c12;
+      color: white;
+      padding: 5px 12px;
+      border-radius: 20px;
+      font-weight: bold;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+  }
+}
+
+/* --- Media Queries --- */
+@media (max-width: 1024px) {
+  .stContainer {
+    grid-template-columns: 1fr;
+    text-align: center;
+    padding: 40px 24px;
+    gap: 20px;
+  }
+  .stGraphicCol {
+    order: 1;
+    .stCircularFrame { width: 300px; height: 300px; margin: 0 auto; }
+  }
+  .stContentCol {
+    order: 2;
+    .stHeroTitle { font-size: 38px; }
+    .stHeroDesc { margin: 0 auto 30px; }
+  }
+  .stRateCardsGroup, .stBtnGroup, .stLastUpdate { justify-content: center; }
+}
+
+@media (max-width: 640px) {
+  .stRateCardsGroup {
+    flex-direction: column;
+    align-items: center;
+    .stRateCard { width: 90%; max-width: 280px; }
+  }
+  .stBtnGroup {
+    flex-direction: column;
+    width: 90%;
+    margin: 0 auto;
+    button { width: 100%; }
+  }
+  .stGraphicCol .stCircularFrame { width: 240px; height: 240px; }
+}

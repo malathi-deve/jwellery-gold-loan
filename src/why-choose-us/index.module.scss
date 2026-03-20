@@ -1,0 +1,110 @@
+.stWhyChooseWrapper {
+  background: linear-gradient(
+    to bottom,
+    #FEF1C6 0%,
+    #FFF8E4 50%,
+    #FFF1CF 100%
+  );;
+  padding: 100px 5%;
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+}
+
+.stHeader {
+  margin-bottom: 60px;
+
+  .stTitle {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    color: #3d1f08;
+    margin-bottom: 15px;
+    font-weight: 700;
+
+    .stTextHighlight {
+      color: #d68900;
+    }
+  }
+
+  .stSubtitle {
+    color: #63320c;
+    font-size: 18px;
+    opacity: 0.8;
+  }
+}
+
+.stFeatureGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.stFeatureCard {
+  background: #ffffff;
+  padding: 40px 30px;
+  border-radius: 30px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  &:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(214, 137, 0, 0.1);
+  }
+
+  .stIconWrapper {
+    width: 70px;
+    height: 70px;
+    background: linear-gradient(135deg, #eeb012, #f39c12);
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 25px;
+    box-shadow: 0 8px 20px rgba(238, 176, 18, 0.3);
+
+    .stIcon {
+      font-size: 28px;
+    }
+  }
+
+  .stFeatureTitle {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    color: #3d1f08;
+    margin-bottom: 15px;
+    font-weight: 700;
+  }
+
+  .stFeatureDesc {
+    font-size: 15px;
+    color: #63320c;
+    line-height: 1.6;
+    opacity: 0.8;
+  }
+}
+
+.stActiveCard {
+  .stIconWrapper {
+    background: linear-gradient(135deg, #a52a2a, #7f1d1d);
+    box-shadow: 0 8px 20px rgba(127, 29, 29, 0.3);
+  }
+}
+
+/* Responsive Logic */
+@media (max-width: 768px) {
+  .stWhyChooseWrapper {
+    padding: 60px 20px;
+  }
+
+  .stTitle {
+    font-size: 36px;
+  }
+
+  .stFeatureGrid {
+    grid-template-columns: 1fr;
+  }
+}

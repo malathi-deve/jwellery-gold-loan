@@ -1,0 +1,175 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;500;600&display=swap');
+
+.stServSection { 
+    background: #FFF1D2; // Hero section தீமிற்கு ஏற்ற பேக்கிரவுண்ட்
+    padding: 100px 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+.stServInner { 
+    max-width: 1280px; 
+    margin: 0 auto; 
+    padding: 0 5%; 
+}
+
+.stSectionHeader {
+    text-align: center;
+    margin-bottom: 60px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.stSectionLabel {
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #d68900; 
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    &::before, &::after {
+        content: '';
+        width: 30px;
+        height: 2px;
+        background: #f39c12;
+    }
+}
+
+.stSectionTitle {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 5vw, 48px);
+    font-weight: 700;
+    line-height: 1.2;
+    color: #78350F;
+    margin-bottom: 16px;
+    
+    em { 
+        font-style: italic; 
+        color: #f39c12;
+    }
+}
+
+.stSectionDesc { 
+    font-size: 18px; 
+    color: #63320c; 
+    line-height: 1.6; 
+    max-width: 600px; 
+    font-weight: 400;
+    opacity: 0.8;
+}
+
+.stServGrid {
+    display: grid; 
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px; 
+    margin-top: 50px;
+}
+
+.stGoldFeatureCard {
+    background: #ffffff;
+    border-radius: 20px; 
+    padding: 45px;
+    display: flex; 
+    gap: 25px; 
+    align-items: flex-start;
+    border: 1px solid rgba(243, 156, 18, 0.2);
+    box-shadow: 0 10px 30px rgba(120, 53, 15, 0.05);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    position: relative; 
+    overflow: hidden;
+
+    &::after {
+        content: '';
+        position: absolute;
+        top: 0; left: 0; width: 100%; height: 4px;
+        background: linear-gradient(90deg, #eeb012, #f39c12);
+        transform: scaleX(0);
+        transition: transform 0.4s ease;
+        transform-origin: left;
+    }
+
+    &:hover {
+        transform: translateY(-10px);
+        border-color: #f39c12;
+        box-shadow: 0 20px 40px rgba(243, 156, 18, 0.15);
+        
+        &::after { transform: scaleX(1); }
+        
+        .stServIconWrap {
+            background: #f39c12;
+            color: white;
+            transform: rotateY(180deg);
+        }
+
+        .stServLink {
+            color: #d68900;
+            gap: 12px;
+        }
+    }
+}
+
+.stServIconWrap {
+    width: 70px; 
+    height: 70px; 
+    border-radius: 15px; 
+    flex-shrink: 0;
+    background: #FFF9EB; 
+    border: 2px solid #F59E0B;
+    display: flex; 
+    align-items: center; 
+    justify-content: center;
+    font-size: 2rem; 
+    color: #f39c12;
+    transition: all 0.5s ease;
+}
+
+.stServContent {
+    .stServTitle {
+        font-family: 'Playfair Display', serif;
+        font-size: 22px; 
+        font-weight: 700;
+        color: #3d1f08; 
+        margin-bottom: 12px;
+    }
+
+    .stServDesc { 
+        font-size: 15px; 
+        color: #63320c; 
+        line-height: 1.6; 
+        margin-bottom: 20px; 
+        opacity: 0.8;
+    }
+
+    .stServLink {
+        font-size: 13px; 
+        font-weight: 700; 
+        color: #f39c12;
+        display: flex; 
+        align-items: center; 
+        gap: 6px; 
+        text-transform: uppercase; 
+        transition: all 0.3s ease;
+        letter-spacing: 1px;
+    }
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+    .stServGrid { grid-template-columns: 1fr; gap: 20px; }
+    .stServInner { padding: 60px 24px; }
+    .stGoldFeatureCard { padding: 30px; }
+}
+
+@media (max-width: 480px) {
+    .stGoldFeatureCard { 
+        flex-direction: column; 
+        text-align: center;
+        align-items: center;
+    }
+    .stServIconWrap { margin-bottom: 10px; }
+    .stServLink { justify-content: center; }
+}

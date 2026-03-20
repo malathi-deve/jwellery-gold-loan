@@ -1,0 +1,341 @@
+.stHowItWorksWrapper {
+  background-color: #fdfaf5;
+  padding: 100px 5%;
+  position: relative;
+  overflow: hidden;
+  font-family: 'Poppins', sans-serif;
+  scroll-margin-top: 100px;
+}
+
+.stGridBg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: 
+    linear-gradient(rgba(214, 137, 0, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(214, 137, 0, 0.05) 1px, transparent 1px);
+  background-size: 80px 80px;
+  pointer-events: none;
+}
+
+.stHeader {
+  text-align: center;
+  margin-bottom: 80px;
+  position: relative;
+  z-index: 2;
+
+  .stTitle {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    color: #3d1f08;
+    font-weight: 700;
+    margin-bottom: 15px;
+
+    .stHighlight {
+      color: #d68900;
+    }
+  }
+
+  .stSubtitle {
+    color: #63320c;
+    font-size: 18px;
+    opacity: 0.8;
+  }
+}
+
+.stTimelineContainer {
+  max-width: 1100px;
+  margin: 0 auto;
+  position: relative;
+  padding: 40px 0;
+}
+
+.stCenterLine {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background-color: #d68900;
+  transform: translateX(-50%);
+  z-index: 1;
+
+  &::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 10px;
+    height: 10px;
+    background: #d68900;
+    border-radius: 50%;
+  }
+}
+
+.stTimelineItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  margin-bottom: 80px;
+  position: relative;
+  z-index: 2;
+
+  .stStepCard {
+    width: 45%;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.03);
+    position: relative;
+    text-align: left;
+
+    .stIconWrapper {
+      width: 60px;
+      height: 60px;
+      background: linear-gradient(135deg, #eeb012, #f39c12);
+      border-radius: 15px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 20px;
+      font-size: 24px;
+      box-shadow: 0 8px 20px rgba(238, 176, 18, 0.2);
+    }
+
+    .stStepTitle {
+      font-family: 'Playfair Display', serif;
+      font-size: 24px;
+      color: #3d1f08;
+      margin-bottom: 15px;
+      font-weight: 700;
+    }
+
+    .stStepDesc {
+      font-size: 15px;
+      color: #63320c;
+      line-height: 1.6;
+      opacity: 0.8;
+    }
+  }
+
+  .stStepNumber {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 50px;
+    height: 50px;
+    background: #d68900;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 18px;
+    box-shadow: 0 0 0 10px #fdfaf5; 
+  }
+}
+
+.stLeftItem {
+  flex-direction: row;
+}
+
+.stRightItem {
+  flex-direction: row-reverse;
+  .stStepCard {
+    text-align: left;
+  }
+}
+
+/* Media Queries for Mobile */
+@media (max-width: 768px) {
+  .stCenterLine {
+    left: 30px;
+  }
+
+  .stTimelineItem {
+    flex-direction: row !important;
+    justify-content: flex-start;
+    padding-left: 80px;
+
+    .stStepCard {
+      width: 100%;
+    }
+
+    .stStepNumber {
+      left: 30px;
+      transform: translateX(-50%);
+    }
+  }
+  
+  .stTitle {
+    font-size: 36px !important;
+  }
+}
+/* Media Queries for Mobile (உங்களுடைய பழைய மீடியா குயரியை நீக்கிவிட்டு இதை இணைக்கவும்) */
+
+@media (max-width: 768px) {
+  .stHowItWorksWrapper {
+    padding: 60px 15px; // திரையின் ஓரத்தில் கொஞ்சம் இடைவெளி
+  }
+
+  .stHeader {
+    margin-bottom: 50px;
+    .stTitle {
+      font-size: 32px !important;
+    }
+    .stSubtitle {
+      font-size: 14px;
+    }
+  }
+
+  // டைம்லைன் கோட்டை இடது பக்கத்திற்கு நகர்த்த
+  .stCenterLine {
+    left: 20px; 
+    transform: none;
+    
+    &::after {
+      left: 0;
+      transform: translateX(-40%);
+    }
+  }
+
+  .stTimelineItem {
+    flex-direction: row !important; // இடது-வலது மாற்றுவதை தடுத்து நேராக்க
+    justify-content: flex-start;
+    padding-left: 50px; // கோட்டிற்கும் கார்டுக்கும் இடைவெளி
+    margin-bottom: 40px; // கார்டுகளுக்கு இடையே இடைவெளி
+
+    .stStepCard {
+      width: 100%;
+      padding: 25px 20px; // மொபைலில் கார்டுக்குள் இருக்கும் Padding குறைப்பு
+      border-radius: 15px;
+
+      .stIconWrapper {
+        width: 45px;
+        height: 45px;
+        font-size: 18px;
+        margin-bottom: 15px;
+      }
+
+      .stStepTitle {
+        font-size: 20px;
+        margin-bottom: 10px;
+      }
+
+      .stStepDesc {
+        font-size: 13px;
+        line-height: 1.5;
+      }
+    }
+
+    // ஸ்டெப் நம்பரை (1, 2, 3) கோட்டின் மீது வைக்க
+    .stStepNumber {
+      left: 20px;
+      width: 35px;
+      height: 35px;
+      font-size: 14px;
+      transform: translateX(-50%);
+      box-shadow: 0 0 0 6px #fdfaf5; // சிறிய திரைக்காக சிறிய கேப்
+    }
+  }
+}
+
+// மிகச்சிறிய மொபைல் போன்களுக்கு (iPhone SE/320px)
+@media (max-width: 350px) {
+  .stTimelineItem {
+    padding-left: 45px;
+    
+    .stStepCard {
+      padding: 20px 15px;
+    }
+  }
+}
+/* Media Queries for Mobile - 320px முதல் 768px வரை சிறப்பாகச் செயல்படும் */
+@media (max-width: 768px) {
+  .stHowItWorksWrapper {
+    padding: 60px 10px; // சுற்றியுள்ள Padding-ஐ குறைத்துள்ளேன்
+  }
+
+  .stHeader {
+    margin-bottom: 40px;
+    .stTitle {
+      font-size: 28px !important; // தலைப்பின் அளவை குறைத்துள்ளேன்
+    }
+    .stSubtitle {
+      font-size: 14px;
+      padding: 0 10px;
+    }
+  }
+
+  // டைம்லைன் கோடு
+  .stCenterLine {
+    left: 15px; // கோட்டை இன்னும் ஓரமாக நகர்த்தியுள்ளேன்
+    transform: none;
+    
+    &::after {
+      left: 0;
+      transform: translateX(-40%);
+    }
+  }
+
+  .stTimelineItem {
+    flex-direction: row !important;
+    justify-content: flex-start;
+    padding-left: 35px; // இடது பக்க இடைவெளியை 35px ஆகக் குறைத்துள்ளேன்
+    margin-bottom: 30px;
+
+    .stStepCard {
+      width: 100%; // கார்டு இப்போது முழு அகலத்தையும் பயன்படுத்தும்
+      padding: 20px 15px; 
+      border-radius: 15px;
+      box-sizing: border-box; // Padding-ஆல் கார்டு வெளியே போவதைத் தடுக்கும்
+
+      .stIconWrapper {
+        width: 40px;
+        height: 40px;
+        font-size: 18px;
+        margin-bottom: 12px;
+      }
+
+      .stStepTitle {
+        font-size: 18px; // டைட்டில் அளவை குறைத்துள்ளேன்
+        margin-bottom: 8px;
+      }
+
+      .stStepDesc {
+        font-size: 13px;
+        line-height: 1.4;
+        width: 100%; // டெக்ஸ்ட் முழுமையாகத் தெரிய
+      }
+    }
+
+    .stStepNumber {
+      left: 15px; // கோட்டின் மீதே நம்பர் அமரும்
+      width: 30px;
+      height: 30px;
+      font-size: 13px;
+      transform: translateX(-50%);
+      box-shadow: 0 0 0 4px #fdfaf5;
+    }
+  }
+}
+
+// மிகச்சிறிய மொபைல் போன்களுக்கு (320px)
+@media (max-width: 330px) {
+  .stTimelineItem {
+    padding-left: 30px; // 320px திரையில் இன்னும் கொஞ்சம் இடம் கிடைக்கும்
+    
+    .stStepCard {
+      padding: 15px 10px;
+      
+      .stStepTitle {
+        font-size: 17px;
+      }
+    }
+  }
+}

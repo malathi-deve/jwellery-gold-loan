@@ -1,0 +1,184 @@
+.stFooterWrapper {
+  background-color: #fdfaf5;
+  padding: 80px 0 30px;
+  border-top: 1px solid rgba(214, 137, 0, 0.1);
+  font-family: 'Poppins', sans-serif;
+}
+
+.stContainer {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 5%;
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr 1fr 1fr;
+  gap: 40px;
+}
+
+.stLogoSection {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+
+  .stLogoIcon {
+    width: 35px;
+    height: 35px;
+    background: linear-gradient(135deg, #eeb012, #d68900);
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 2px;
+
+    .stLayer {
+      width: 16px;
+      height: 2px;
+      background-color: white;
+      border-radius: 1px;
+    }
+  }
+
+  .stBrandName {
+    .stMainTitle {
+      font-family: 'Playfair Display', serif;
+      font-size: 20px;
+      color: #63320c;
+      margin: 0;
+      line-height: 1;
+    }
+    .stSubTitle {
+      font-size: 11px;
+      color: #d68900;
+      font-weight: 600;
+    }
+  }
+}
+
+.stBrandDesc {
+  color: #63320c;
+  font-size: 14px;
+  line-height: 1.6;
+  opacity: 0.8;
+}
+
+.stColTitle {
+  font-family: 'Playfair Display', serif;
+  color: #3d1f08;
+  font-size: 18px;
+  margin-bottom: 25px;
+  font-weight: 700;
+}
+
+.stLinks {
+  list-style: none;
+  padding: 0;
+  
+  li {
+    color: #63320c;
+    font-size: 14px;
+    margin-bottom: 12px;
+    cursor: pointer;
+    transition: color 0.3s ease;
+
+    &:hover {
+      color: #d68900;
+    }
+  }
+}
+
+.stContactInfo {
+  p {
+    color: #63320c;
+    font-size: 14px;
+    margin-bottom: 15px;
+    line-height: 1.6;
+  }
+}
+
+.stMapPlaceholder {
+  width: 100%;
+  height: 120px;
+  background-color: #fff;
+  border-radius: 15px;
+  border: 1px solid rgba(214, 137, 0, 0.1);
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+
+  .stMapCard {
+    text-align: center;
+    span { font-size: 12px; color: #aaa; }
+    .stPin { color: #d32f2f; font-size: 20px; margin-top: 5px; }
+  }
+}
+
+.stSocialLinks {
+  display: flex;
+  gap: 15px;
+
+  .stSocialIcon {
+    width: 32px;
+    height: 32px;
+    background: #fff;
+    border: 1px solid rgba(214, 137, 0, 0.2);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    color: #d68900;
+    cursor: pointer;
+    transition: all 0.3s ease;
+
+    &:hover {
+      background: #d68900;
+      color: #fff;
+    }
+  }
+}
+
+.stBottomBar {
+  max-width: 1280px;
+  margin: 60px auto 0;
+  padding: 25px 5% 0;
+  border-top: 1px solid rgba(214, 137, 0, 0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  p { font-size: 12px; color: #888; }
+
+  .stLegalLinks {
+    display: flex;
+    gap: 25px;
+    span { font-size: 12px; color: #888; cursor: pointer; }
+  }
+}
+
+/* Responsive View */
+@media (max-width: 1024px) {
+  .stContainer {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .stContainer {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  
+  .stLogoSection, .stSocialLinks {
+    justify-content: center;
+  }
+
+  .stBottomBar {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+}
